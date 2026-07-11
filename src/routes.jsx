@@ -30,6 +30,11 @@ const router = createBrowserRouter([
             }
         ]
     }
-])
+],
+{
+    basename: "/drinkland/"
+}
+
+)
 
 export default router
