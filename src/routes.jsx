@@ -32,7 +32,7 @@ const router = createBrowserRouter([
     }
 ],
 {
-    basename: "/drinkland/"
+    basename: "/drinkland"
 }
 
 )
