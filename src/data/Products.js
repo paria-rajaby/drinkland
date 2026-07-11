@@ -4,7 +4,7 @@ const productsData = [
     name: "Orange Juice",
     price: 120,
     category: "juice",
-    image: "/productsimg/orangejuice.jpg",
+    image: "./productsimg/orangejuice.jpg",
     isPopular: true ,
     isNew :true,
     isCheap: false
@@ -14,7 +14,7 @@ const productsData = [
     name: "Apple Juice",
     price: 100,
     category: "juice",
-    image: "/productsimg/applejuice.jpg",
+    image: "./productsimg/applejuice.jpg",
     isPopular: false ,
     isNew :true,
     isCheap: true
@@ -24,7 +24,7 @@ const productsData = [
     name: "Mango Juice",
     price: 150,
     category: "juice",
-    image: "/productsimg/mangojuice.jpg",
+    image: "./productsimg/mangojuice.jpg",
     isPopular: true ,
     isNew :false,
     isCheap: false
@@ -34,7 +34,7 @@ const productsData = [
     name: "Pomegranate Juice",
     price: 99,
     category: "juice",
-    image: "/productsimg/pomegranatejuice.jpg",
+    image: "./productsimg/pomegranatejuice.jpg",
     isPopular: true ,
     isNew :true,
     isCheap: true
@@ -44,7 +44,7 @@ const productsData = [
     name: "Watermelon Juice",
     price: 80,
     category: "juice",
-    image: "/productsimg/watermelonjuice.jpg",
+    image: "./productsimg/watermelonjuice.jpg",
     isPopular: false ,
     isNew :true,
     isCheap: true
@@ -54,7 +54,7 @@ const productsData = [
     name: "Americano",
     price: 110,
     category: "coffee",
-    image: "/productsimg/americano.jpg",
+    image: "./productsimg/americano.jpg",
     isPopular: true ,
     isNew :true,
     isCheap: false
@@ -64,7 +64,7 @@ const productsData = [
     name: "Caramel Macchiato",
     price: 100,
     category: "coffee",
-    image: "/productsimg/caramelmacchiato.jpg",
+    image: "./productsimg/caramelmacchiato.jpg",
     isPopular: true ,
     isNew :false,
     isCheap: true
@@ -74,7 +74,7 @@ const productsData = [
     name: "Espresso",
     price: 90,
     category: "coffee",
-    image: "/productsimg/espresso.jpg",
+    image: "./productsimg/espresso.jpg",
     isPopular: true ,
     isNew :true,
     isCheap: true
@@ -84,7 +84,7 @@ const productsData = [
     name: "Ice Latte",
     price: 100,
     category: "coffee",
-    image: "/productsimg/icelatte.jpg",
+    image: "./productsimg/icelatte.jpg",
     isPopular: false ,
     isNew :true,
     isCheap: true
@@ -94,7 +94,7 @@ const productsData = [
     name: "Ice Mocha",
     price: 120,
     category: "coffee",
-    image: "/productsimg/icemocha.jpg",
+    image: "./productsimg/icemocha.jpg",
     isPopular: true ,
     isNew :true,
     isCheap: false
@@ -104,7 +104,7 @@ const productsData = [
     name: "Banana Smoothie",
     price: 120,
     category: "smoothie",
-    image: "/productsimg/bananasmoothie.jpg",
+    image: "./productsimg/bananasmoothie.jpg",
     isPopular: false ,
     isNew :true,
     isCheap: false
@@ -114,7 +114,7 @@ const productsData = [
     name: "Berry Smoothie",
     price: 100,
     category: "smoothie",
-    image: "/productsimg/berrysmoothie.jpg",
+    image: "./productsimg/berrysmoothie.jpg",
     isPopular: true ,
     isNew :false,
     isCheap: true
@@ -124,7 +124,7 @@ const productsData = [
     name: "Pineapple Smoothie",
     price: 130,
     category: "smoothie",
-    image: "/productsimg/pineapplesmoothie.jpg",
+    image: "./productsimg/pineapplesmoothie.jpg",
     isPopular: false ,
     isNew :true,
     isCheap: false
@@ -134,7 +134,7 @@ const productsData = [
     name: "Strawberry Smoothie",
     price: 100,
     category: "smoothie",
-    image: "/productsimg/strawberrysmoothi.jpg",
+    image: "./productsimg/strawberrysmoothi.jpg",
     isPopular: true ,
     isNew :true,
     isCheap: true
@@ -144,7 +144,7 @@ const productsData = [
     name: "Vanilla Shake",
     price: 100,
     category: "shake",
-    image: "/productsimg/vanillashake.jpg",
+    image: "./productsimg/vanillashake.jpg",
     isPopular: false ,
     isNew :true,
     isCheap: true
@@ -154,7 +154,7 @@ const productsData = [
     name: "Chocolate Shake",
     price: 120,
     category: "shake",
-    image: "/productsimg/chocolateshake.jpg",
+    image: "./productsimg/chocolateshake.jpg",
     isPopular: true ,
     isNew :true,
     isCheap: false
@@ -164,7 +164,7 @@ const productsData = [
     name: "Peanut Shake",
     price: 100,
     category: "shake",
-    image: "/productsimg/peanutshake.jpg",
+    image: "./productsimg/peanutshake.jpg",
     isPopular: false ,
     isNew :false,
     isCheap: true
@@ -174,7 +174,7 @@ const productsData = [
     name: "Strawberry Shake",
     price: 110,
     category: "shake",
-    image: "/productsimg/strawberryshake.jpg",
+    image: "./productsimg/strawberryshake.jpg",
     isPopular: true ,
     isNew :true,
     isCheap: false

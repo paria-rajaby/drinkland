@@ -47,7 +47,7 @@ export default function Footer() {
             <div className='flex items-center justify-between mt-7'>
                 <p className="w-1/2">Lorem ipsum dolor sit amet consectetur.</p>
                 <div className='hidden sm:flex items-center gap-1.5'>
-                    <img src="images/o.png" className="md:w-10 w-7 md:h-10 h-7"/>
+                    <img src="./images/o.png" className="md:w-10 w-7 md:h-10 h-7"/>
                     <span className='chelsea md:text-base text-sm'>DRINK LAND</span>
                 </div>
                 <div className="flex items-center gap-1.5 text-orange-400">

@@ -1,10 +1,10 @@
 
 import CategoryCard from '../CategoryCard/CategoryCard'
   const categories = [
-  {id: 1 , title:"Coffee" ,slug:"coffee" , img:"./public/images/drink3.jpg" , desc:"Lorem, ipsum dolor sit amet consectetur adipisicing elit. Perferendis sed ipsam libero amet, labore vero ipsum nihil corporis aut possimus eaque error et dolore ullam veritatis doloremque praesentium aperiam accusamus."},
-  {id: 2 , title:"Smoothie",slug:"smoothie" , img:"./public/images/drink1.jpg"  , desc:"Lorem, ipsum dolor sit amet consectetur adipisicing elit. Perferendis sed ipsam libero amet, labore vero ipsum nihil corporis aut possimus eaque error et dolore ullam veritatis doloremque praesentium aperiam accusamus."},
-  {id: 3 , title:"Juice" ,slug:"juice" ,  img:"./public/images/drink2.jpg" , desc:"Lorem, ipsum dolor sit amet consectetur adipisicing elit. Perferendis sed ipsam libero amet, labore vero ipsum nihil corporis aut possimus eaque error et dolore ullam veritatis doloremque praesentium aperiam accusamus." },
-  {id: 4 , title:"Shake" ,slug:"shake" ,  img:"./public/images/drink4.jpg" , desc:"Lorem, ipsum dolor sit amet consectetur adipisicing elit. Perferendis sed ipsam libero amet, labore vero ipsum nihil corporis aut possimus eaque error et dolore ullam veritatis doloremque praesentium aperiam accusamus."},
+  {id: 1 , title:"Coffee" ,slug:"coffee" , img:"./images/drink3.jpg" , desc:"Lorem, ipsum dolor sit amet consectetur adipisicing elit. Perferendis sed ipsam libero amet, labore vero ipsum nihil corporis aut possimus eaque error et dolore ullam veritatis doloremque praesentium aperiam accusamus."},
+  {id: 2 , title:"Smoothie",slug:"smoothie" , img:"./images/drink1.jpg"  , desc:"Lorem, ipsum dolor sit amet consectetur adipisicing elit. Perferendis sed ipsam libero amet, labore vero ipsum nihil corporis aut possimus eaque error et dolore ullam veritatis doloremque praesentium aperiam accusamus."},
+  {id: 3 , title:"Juice" ,slug:"juice" ,  img:"./images/drink2.jpg" , desc:"Lorem, ipsum dolor sit amet consectetur adipisicing elit. Perferendis sed ipsam libero amet, labore vero ipsum nihil corporis aut possimus eaque error et dolore ullam veritatis doloremque praesentium aperiam accusamus." },
+  {id: 4 , title:"Shake" ,slug:"shake" ,  img:"./images/drink4.jpg" , desc:"Lorem, ipsum dolor sit amet consectetur adipisicing elit. Perferendis sed ipsam libero amet, labore vero ipsum nihil corporis aut possimus eaque error et dolore ullam veritatis doloremque praesentium aperiam accusamus."},
   ]
 
 
